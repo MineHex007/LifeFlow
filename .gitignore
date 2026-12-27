@@ -6,6 +6,9 @@ dist/
 dist-ssr/
 
 # Local env & editor
+.env
+.env.*
+!.env.example
 *.local
 .DS_Store
 .vscode/*
