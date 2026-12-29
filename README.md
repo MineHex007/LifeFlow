@@ -107,7 +107,7 @@ LifeFlow/
 ├── vite.config.js               # Vite 配置（Vue 插件 + Vant 按需引入）
 ├── VERSION_HISTORY.md           # Android 版本历史与版本号规则
 ├── start.bat                    # Windows 一键启动开发服务器
-├── LICENSE                      # MIT 许可证
+├── LICENSE                      # GPL-3.0 许可证
 ├── .gitignore                   # Git 忽略规则
 └── README.md
 ```
@@ -322,6 +322,6 @@ android/app/build/outputs/apk/debug/app-debug.apk
 
 ## 开源许可证
 
-本项目采用 [MIT License](./LICENSE) 开源，Copyright ©️ 2026 Minecraft86837
+本项目采用 [GNU General Public License v3.0（GPL-3.0）](./LICENSE) 开源，Copyright (C) 2026 Minecraft86837
 
-你可以在遵守许可证条款的前提下自由使用、复制、修改、合并、发布、分发、再许可及销售本软件的副本，但需在副本或重要部分中保留上述版权声明与许可声明。本软件按「现状」提供，不附带任何明示或暗示的担保。
+你可以在遵守 GPL-3.0 条款的前提下使用、复制、修改和分发本软件：分发本软件或基于它的修改版时，必须同样以 GPL-3.0 许可证开源，并保留版权声明与许可声明。本软件按「现状」提供，不附带任何明示或暗示的担保。完整条款见 [LICENSE](./LICENSE)。
