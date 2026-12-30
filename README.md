@@ -137,7 +137,7 @@ LifeFlow/
 ### 0. 获取源码
 
 ```bash
-git clone https://github.com/MinHex007/LifeFlow.git
+git clone https://github.com/MineHex007/LifeFlow.git
 cd LifeFlow
 ```
 
